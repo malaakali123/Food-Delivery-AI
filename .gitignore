@@ -1,0 +1,13 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+dist/
+venv/
+**/zomato.csv
+Dataset/
+datasets/raw/zomato.csv
+Dataset/zomato.csv
+*.csv
